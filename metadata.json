@@ -1,0 +1,6 @@
+{
+  "name": "DUSTY BREW - Café & Bistro",
+  "description": "Modern single-page website for DUSTY BREW Café & Bistro in Dehri-on-Sone, Bihar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
