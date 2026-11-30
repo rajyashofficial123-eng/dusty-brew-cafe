@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
 
@@ -64,9 +64,23 @@
       font-family: var(--font-sans);
       background-color: var(--cream);
       color: var(--espresso);
-      line-height: 1.6;
+      line-height: 1.65;
       -webkit-font-smoothing: antialiased;
       -moz-osx-font-smoothing: grayscale;
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: var(--font-serif);
+    }
+
+    p {
+      line-height: 1.65;
+    }
+
+    p + p {
+      margin-top: 0.85em;
     }
 
     img {
@@ -130,9 +144,9 @@
 
     .brand-title {
       font-family: var(--font-serif);
-      font-size: 1.25rem;
+      font-size: 1.3125rem;
       font-weight: 700;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.1em;
       color: var(--amber);
       white-space: nowrap;
     }
@@ -142,8 +156,9 @@
       align-items: center;
       gap: 8px;
       margin-top: 3px;
-      font-family: var(--font-sans);
-      font-size: 0.6875rem;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 0.8125rem;
       font-weight: 500;
       letter-spacing: 0.06em;
       color: var(--amber);
@@ -163,14 +178,16 @@
     .nav-desktop {
       display: flex;
       align-items: center;
-      gap: 34px;
+      gap: 28px;
     }
 
     .nav-link {
       position: relative;
       padding: 6px 2px;
-      font-size: 0.9375rem;
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
       font-weight: 500;
+      letter-spacing: 0.025em;
       color: var(--text-light-muted);
       white-space: nowrap;
       flex-shrink: 0;
@@ -271,8 +288,10 @@
       display: block;
       padding: 11px 12px;
       border-radius: 8px;
-      font-size: 0.95rem;
+      font-family: var(--font-sans);
+      font-size: 0.9375rem;
       font-weight: 500;
+      letter-spacing: 0.02em;
       color: var(--text-light-muted);
       transition: background-color 160ms var(--ease-out), color 160ms var(--ease-out);
     }
@@ -329,27 +348,35 @@
 
     .hero-heading {
       font-family: var(--font-serif);
-      font-size: clamp(2.25rem, 4.4vw, 3.625rem);
+      font-size: clamp(2.5rem, 5vw, 4.25rem);
       font-weight: 600;
-      line-height: 1.18;
-      letter-spacing: -0.01em;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
       color: var(--cream);
       text-wrap: balance;
       text-shadow: 0 2px 18px rgba(0, 0, 0, 0.45);
       margin-bottom: 28px;
     }
 
+    .hero-italic {
+      font-style: italic;
+      font-weight: 500;
+    }
+
     .hero-cta {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 13px 32px;
+      padding: 14px 34px;
       border-radius: 9999px;
       background-color: var(--amber);
       color: var(--espresso);
-      font-size: 0.96875rem;
-      font-weight: 600;
-      letter-spacing: 0.01em;
+      font-family: var(--font-sans);
+      font-size: 0.84375rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      line-height: 1;
       white-space: nowrap;
       box-shadow: 0 6px 20px rgba(0, 0, 0, 0.28);
       transition: background-color 180ms var(--ease-out), transform 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
@@ -374,12 +401,24 @@
       padding-bottom: 68px;
     }
 
+    .section-eyebrow {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      line-height: 1.4;
+      color: var(--espresso-muted);
+      margin-bottom: 6px;
+    }
+
     .section-title {
       font-family: var(--font-serif);
-      font-size: clamp(1.625rem, 2.5vw, 2.0625rem);
+      font-size: clamp(1.85rem, 3vw, 2.35rem);
       font-weight: 600;
+      line-height: 1.18;
       color: var(--espresso);
-      letter-spacing: -0.01em;
+      letter-spacing: -0.02em;
       margin-bottom: 22px;
     }
 
@@ -424,8 +463,12 @@
       padding: 28px 16px 14px;
       background: linear-gradient(180deg, rgba(44, 30, 22, 0) 0%, rgba(33, 22, 16, 0.82) 100%);
       color: var(--cream);
-      font-size: 0.875rem;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 0.96875rem;
       font-weight: 500;
+      letter-spacing: 0.01em;
+      line-height: 1.4;
       opacity: 0;
       transition: opacity 200ms var(--ease-out);
       pointer-events: none;
@@ -464,14 +507,20 @@
     }
 
     .menu-card-title {
-      font-family: var(--font-sans);
-      font-size: 1.15rem;
-      font-weight: 700;
-      line-height: 1.3;
+      font-family: var(--font-serif);
+      font-size: 1.3125rem;
+      font-weight: 600;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
       color: var(--espresso);
       margin-bottom: 18px;
       padding-bottom: 12px;
       border-bottom: 1px solid rgba(44, 30, 22, 0.1);
+    }
+
+    .serif-amp {
+      font-style: italic;
+      font-weight: 500;
     }
 
     .menu-list {
@@ -519,19 +568,198 @@
     .menu-item-name {
       flex: 1;
       min-width: 0;
-      font-size: 0.9375rem;
+      font-family: var(--font-serif);
+      font-size: 1.03125rem;
       font-weight: 600;
       line-height: 1.35;
+      letter-spacing: -0.005em;
       color: var(--espresso);
     }
 
     .menu-item-price {
-      font-size: 0.9375rem;
-      font-weight: 600;
+      font-family: var(--font-sans);
+      font-size: 0.875rem;
+      font-weight: 500;
+      letter-spacing: 0.025em;
       font-variant-numeric: tabular-nums;
       color: var(--espresso-muted);
       white-space: nowrap;
       flex-shrink: 0;
+    }
+
+    /* ==========================================================================
+       4B. Book a Table Section
+       ========================================================================== */
+    .section-book {
+      padding-top: 8px;
+      padding-bottom: 72px;
+    }
+
+    .book-header {
+      margin-bottom: 24px;
+    }
+
+    .book-header .section-title {
+      margin-bottom: 8px;
+    }
+
+    .book-subtitle {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      line-height: 1.65;
+      color: var(--espresso-muted);
+      max-width: 64ch;
+    }
+
+    .book-card {
+      background-color: var(--card-beige);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 30px;
+      box-shadow: var(--shadow-card);
+    }
+
+    .book-form {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px 22px;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .form-field--full {
+      grid-column: 1 / -1;
+    }
+
+    .form-label {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--espresso);
+    }
+
+    .form-required {
+      color: #9A4A1F;
+      margin-left: 2px;
+    }
+
+    .form-input,
+    .form-select,
+    .form-textarea {
+      width: 100%;
+      min-height: 46px;
+      padding: 11px 14px;
+      border: 1px solid rgba(44, 30, 22, 0.18);
+      border-radius: 10px;
+      background-color: #FAF6F0;
+      color: var(--espresso);
+      font-family: var(--font-sans);
+      font-size: 0.9375rem;
+      transition: border-color 180ms var(--ease-out), box-shadow 180ms var(--ease-out), background-color 180ms var(--ease-out);
+    }
+
+    .form-textarea {
+      min-height: 86px;
+      resize: vertical;
+      line-height: 1.65;
+    }
+
+    .form-input::placeholder,
+    .form-textarea::placeholder {
+      color: rgba(92, 73, 62, 0.65);
+    }
+
+    .form-input:focus,
+    .form-select:focus,
+    .form-textarea:focus {
+      outline: none;
+      border-color: var(--amber-hover);
+      background-color: #FFFFFF;
+      box-shadow: 0 0 0 3px rgba(212, 163, 115, 0.28);
+    }
+
+    .book-actions {
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 4px;
+    }
+
+    .book-submit-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 48px;
+      padding: 13px 30px;
+      border-radius: 9999px;
+      background-color: var(--amber);
+      color: var(--espresso);
+      font-family: var(--font-sans);
+      font-size: 0.84375rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      line-height: 1;
+      white-space: nowrap;
+      box-shadow: 0 6px 18px rgba(44, 30, 22, 0.14);
+      transition: background-color 180ms var(--ease-out), transform 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
+    }
+
+    .book-submit-btn:hover {
+      background-color: var(--amber-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(44, 30, 22, 0.2);
+    }
+
+    .book-hours-note {
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      line-height: 1.65;
+      color: var(--espresso-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .book-status {
+      grid-column: 1 / -1;
+      display: none;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 16px;
+      border-radius: 10px;
+      background-color: rgba(212, 163, 115, 0.22);
+      border: 1px solid rgba(196, 143, 92, 0.45);
+      color: var(--espresso);
+      font-size: 0.9375rem;
+      font-weight: 500;
+      line-height: 1.65;
+    }
+
+    .book-status.visible {
+      display: flex;
+    }
+
+    .book-status-link {
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      margin-left: auto;
+      white-space: nowrap;
     }
 
     /* ==========================================================================
@@ -569,18 +797,21 @@
 
     .footer-heading {
       font-family: var(--font-serif);
-      font-size: 1.15rem;
+      font-size: 1.35rem;
       font-weight: 600;
+      line-height: 1.2;
+      letter-spacing: -0.015em;
       color: var(--cream);
-      margin-bottom: 4px;
+      margin-bottom: 6px;
     }
 
     .footer-address {
+      font-family: var(--font-sans);
       font-style: normal;
       font-size: 0.95rem;
       color: var(--text-light-muted);
-      line-height: 1.55;
-      margin-bottom: 14px;
+      line-height: 1.65;
+      margin-bottom: 16px;
     }
 
     .footer-hours-block {
@@ -591,14 +822,19 @@
     }
 
     .footer-hours-label {
-      font-size: 0.95rem;
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
       font-weight: 600;
-      color: var(--cream);
-      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--amber);
+      margin-bottom: 6px;
     }
 
     .footer-hours-time {
-      font-size: 0.9375rem;
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      line-height: 1.65;
       color: var(--text-light-muted);
       font-variant-numeric: tabular-nums;
       margin-bottom: 16px;
@@ -614,13 +850,18 @@
     .btn-outline-amber {
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 8px;
-      padding: 9px 18px;
+      padding: 10px 20px;
       border-radius: 9999px;
       border: 1px solid rgba(212, 163, 115, 0.55);
       color: var(--amber);
-      font-size: 0.875rem;
-      font-weight: 600;
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      line-height: 1;
       white-space: nowrap;
       transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out), border-color 180ms var(--ease-out);
     }
@@ -634,13 +875,18 @@
     .btn-solid-amber {
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 8px;
-      padding: 9px 18px;
+      padding: 10px 20px;
       border-radius: 9999px;
       background-color: var(--amber);
       color: var(--espresso);
-      font-size: 0.875rem;
-      font-weight: 600;
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      line-height: 1;
       white-space: nowrap;
       transition: background-color 180ms var(--ease-out), transform 180ms var(--ease-out);
     }
@@ -665,7 +911,10 @@
       justify-content: space-between;
       gap: 16px;
       flex-wrap: wrap;
-      font-size: 0.8125rem;
+      font-family: var(--font-sans);
+      font-size: 0.8rem;
+      letter-spacing: 0.04em;
+      line-height: 1.65;
       color: rgba(211, 197, 182, 0.72);
     }
 
@@ -712,7 +961,10 @@
       gap: 16px;
       padding: 14px 20px;
       color: var(--cream);
-      font-size: 0.9375rem;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1rem;
+      line-height: 1.5;
     }
 
     .lightbox-close {
@@ -783,6 +1035,23 @@
         grid-column: auto;
       }
 
+      .section-book {
+        padding-bottom: 56px;
+      }
+
+      .book-card {
+        padding: 22px 18px;
+      }
+
+      .book-form {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .book-submit-btn {
+        width: 100%;
+      }
+
       .footer-main {
         flex-direction: column;
         gap: 28px;
@@ -824,6 +1093,7 @@
         <a href="#home" class="nav-link active" data-section="home">Home</a>
         <a href="#menu" class="nav-link" data-section="menu">Our Menu</a>
         <a href="#gallery" class="nav-link" data-section="gallery">Gallery</a>
+        <a href="#book-table" class="nav-link" data-section="book-table">Book a Table</a>
         <a href="#visit" class="nav-link" data-section="visit">Visit Us</a>
       </nav>
 
@@ -866,6 +1136,7 @@
         <li><a href="#home" class="nav-mobile-link active" data-section="home">Home</a></li>
         <li><a href="#menu" class="nav-mobile-link" data-section="menu">Our Menu</a></li>
         <li><a href="#gallery" class="nav-mobile-link" data-section="gallery">Gallery</a></li>
+        <li><a href="#book-table" class="nav-mobile-link" data-section="book-table">Book a Table</a></li>
         <li><a href="#visit" class="nav-mobile-link" data-section="visit">Visit Us</a></li>
       </ul>
     </nav>
@@ -887,7 +1158,7 @@
 
       <div class="hero-content">
         <h1 class="hero-heading">
-          Good Food. Great Coffee.<br />Great Vibes.
+          Good Food. Great Coffee.<br /><em class="hero-italic">Great Vibes.</em>
         </h1>
         <a href="#menu" class="hero-cta">Explore Menu</a>
       </div>
@@ -898,6 +1169,7 @@
          ====================================================================== -->
     <section id="gallery" class="section">
       <div class="container">
+        <p class="section-eyebrow">Atmosphere &amp; Moments</p>
         <h2 class="section-title">Cafe Gallery</h2>
 
         <div class="gallery-grid">
@@ -960,6 +1232,7 @@
          ====================================================================== -->
     <section id="menu" class="section section-menu">
       <div class="container">
+        <p class="section-eyebrow">Curated Offerings</p>
         <h2 class="section-title">Signature Menu</h2>
 
         <div class="menu-grid">
@@ -1027,7 +1300,7 @@
 
           <!-- Card 2: Comfort Food & Bistro Bites -->
           <article class="menu-card">
-            <h3 class="menu-card-title">Comfort Food &amp; Bistro Bites</h3>
+            <h3 class="menu-card-title">Comfort Food <em class="serif-amp">&amp;</em> Bistro Bites</h3>
             <ul class="menu-list">
               <li class="menu-item">
                 <div class="menu-item-thumb">
@@ -1089,7 +1362,7 @@
 
           <!-- Card 3: Bakery & Desserts -->
           <article class="menu-card">
-            <h3 class="menu-card-title">Bakery &amp; Desserts</h3>
+            <h3 class="menu-card-title">Bakery <em class="serif-amp">&amp;</em> Desserts</h3>
             <ul class="menu-list">
               <li class="menu-item">
                 <div class="menu-item-thumb">
@@ -1134,6 +1407,124 @@
               </li>
             </ul>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         4B. BOOK A TABLE SECTION
+         ====================================================================== -->
+    <section id="book-table" class="section section-book">
+      <div class="container">
+        <div class="book-header">
+          <p class="section-eyebrow">Table Reservations</p>
+          <h2 class="section-title">Book a Table</h2>
+          <p class="book-subtitle">
+            Reserve your spot at DUSTY BREW for coffee, wood-fired bites, or cozy evening gatherings.
+          </p>
+        </div>
+
+        <div class="book-card">
+          <form id="bookTableForm" class="book-form">
+            <div class="form-field">
+              <label for="bookingName" class="form-label">
+                Full Name<span class="form-required" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text"
+                id="bookingName"
+                name="name"
+                class="form-input"
+                placeholder="e.g., Aarav Sharma"
+                autocomplete="name"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="bookingPhone" class="form-label">
+                Customer Phone Number<span class="form-required" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="tel"
+                id="bookingPhone"
+                name="phone"
+                class="form-input"
+                placeholder="e.g., +91 98765 43210"
+                autocomplete="tel"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="bookingDate" class="form-label">
+                Date<span class="form-required" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="date"
+                id="bookingDate"
+                name="date"
+                class="form-input"
+                required
+              />
+            </div>
+
+            <div class="form-field">
+              <label for="bookingTime" class="form-label">
+                Time<span class="form-required" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="time"
+                id="bookingTime"
+                name="time"
+                class="form-input"
+                required
+              />
+            </div>
+
+            <div class="form-field form-field--full">
+              <label for="bookingGuests" class="form-label">
+                Guests<span class="form-required" aria-hidden="true">*</span>
+              </label>
+              <select id="bookingGuests" name="guests" class="form-select" required>
+                <option value="1 Person">1 Person</option>
+                <option value="2 People" selected>2 People</option>
+                <option value="3–4 People">3–4 People</option>
+                <option value="5–6 People">5–6 People</option>
+                <option value="Group 7+">Group 7+</option>
+              </select>
+            </div>
+
+            <div class="form-field form-field--full">
+              <label for="bookingRequest" class="form-label">
+                Special Request
+              </label>
+              <textarea
+                id="bookingRequest"
+                name="request"
+                class="form-textarea"
+                placeholder="Optional (e.g., Birthday, corner table)"
+              ></textarea>
+            </div>
+
+            <div class="book-actions">
+              <button type="submit" class="book-submit-btn">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+                Book Table via WhatsApp
+              </button>
+              <span class="book-hours-note">Open Daily: 11:00 AM &ndash; 10:00 PM</span>
+            </div>
+
+            <div id="bookingStatus" class="book-status" role="status" aria-live="polite">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span id="bookingStatusText">Redirecting to WhatsApp to confirm your table...</span>
+              <a id="bookingFallbackLink" href="#" target="_blank" rel="noopener noreferrer" class="book-status-link">Open WhatsApp</a>
+            </div>
+          </form>
         </div>
       </div>
     </section>
@@ -1225,7 +1616,7 @@
       const mobileToggle = document.getElementById('mobileMenuToggle');
       const mobileDrawer = document.getElementById('mobileNavDrawer');
       const navLinks = document.querySelectorAll('[data-section]');
-      const sections = ['home', 'gallery', 'menu', 'visit']
+      const sections = ['home', 'gallery', 'menu', 'book-table', 'visit']
         .map(function (id) { return document.getElementById(id); })
         .filter(Boolean);
 
@@ -1334,6 +1725,56 @@
           closeLightbox();
         }
       });
+
+      // Book a Table Form: Disable past dates & instant WhatsApp redirect
+      const bookingForm = document.getElementById('bookTableForm');
+      const bookingDateInput = document.getElementById('bookingDate');
+      const bookingStatus = document.getElementById('bookingStatus');
+      const bookingFallbackLink = document.getElementById('bookingFallbackLink');
+      // REPLACE WHATSAPP NUMBER: Update 919876543210 with your real WhatsApp business number
+      const BOOKING_WHATSAPP_NUMBER = '919876543210';
+
+      if (bookingDateInput) {
+        const now = new Date();
+        const yyyy = now.getFullYear();
+        const mm = String(now.getMonth() + 1).padStart(2, '0');
+        const dd = String(now.getDate()).padStart(2, '0');
+        bookingDateInput.min = yyyy + '-' + mm + '-' + dd;
+      }
+
+      if (bookingForm) {
+        bookingForm.addEventListener('submit', function (event) {
+          event.preventDefault();
+
+          const name = (document.getElementById('bookingName')?.value || '').trim();
+          const phone = (document.getElementById('bookingPhone')?.value || '').trim();
+          const date = (document.getElementById('bookingDate')?.value || '').trim();
+          const time = (document.getElementById('bookingTime')?.value || '').trim();
+          const guests = (document.getElementById('bookingGuests')?.value || '').trim();
+          const rawRequest = (document.getElementById('bookingRequest')?.value || '').trim();
+          const specialRequest = rawRequest || 'None';
+
+          const message =
+            '*New Table Booking - Dusty Brew Cafe*%0A' +
+            '*Name:* ' + encodeURIComponent(name) + '%0A' +
+            '*Phone:* ' + encodeURIComponent(phone) + '%0A' +
+            '*Date:* ' + encodeURIComponent(date) + '%0A' +
+            '*Time:* ' + encodeURIComponent(time) + '%0A' +
+            '*Guests:* ' + encodeURIComponent(guests) + '%0A' +
+            '*Special Request:* ' + encodeURIComponent(specialRequest);
+
+          const whatsappUrl = 'https://wa.me/' + BOOKING_WHATSAPP_NUMBER + '?text=' + message;
+
+          if (bookingFallbackLink) {
+            bookingFallbackLink.href = whatsappUrl;
+          }
+          if (bookingStatus) {
+            bookingStatus.classList.add('visible');
+          }
+
+          window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        });
+      }
     })();
   </script>
 </body>
